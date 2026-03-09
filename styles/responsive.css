@@ -1,0 +1,85 @@
+/* Diseño responsivo: tablets y pantallas medianas */
+@media screen and (max-width: 768px) {
+    .bg-glow {
+        background: radial-gradient(
+            ellipse 100% 60% at 50% -10%,
+            rgba(124, 58, 237, 0.2) 0%,
+            transparent 60%
+        );
+    }
+
+    header {
+        padding: 2rem 1.25rem;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .header-sub {
+        font-size: 0.9rem;
+    }
+
+    main {
+        padding: 1.5rem 1.25rem;
+    }
+
+    #contenido {
+        padding: 1.5rem;
+        min-height: 100px;
+    }
+}
+
+/* Diseño responsivo: móviles */
+@media screen and (max-width: 480px) {
+    header {
+        padding: 1.5rem 1rem;
+    }
+
+    header h1 {
+        font-size: 1.35rem;
+    }
+
+    .header-sub {
+        font-size: 0.85rem;
+    }
+
+    main {
+        padding: 1.25rem 1rem;
+    }
+
+    #contenido {
+        padding: 1.25rem;
+        border-radius: 12px;
+        font-size: 1rem;
+    }
+
+    .header-in {
+        animation-duration: 0.6s;
+    }
+
+    .main-in {
+        animation-duration: 0.6s;
+        animation-delay: 0.15s;
+    }
+
+    .card-in {
+        animation-duration: 0.5s;
+        animation-delay: 0.25s;
+    }
+}
+
+/* Preferencia de movimiento reducido (accesibilidad) */
+@media (prefers-reduced-motion: reduce) {
+    .bg-glow,
+    .header-in,
+    .main-in,
+    .card-in {
+        animation: none;
+        opacity: 1;
+    }
+
+    .card-in.content-loaded {
+        animation: none;
+    }
+}
